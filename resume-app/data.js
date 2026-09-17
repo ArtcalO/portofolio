@@ -5,6 +5,7 @@ const DEFAULT_DATA = {
   profile: {
     firstName: "Carmel",
     lastName: "Niyungeko",
+    photo: "",
     title: { en: "Fullstack Developer", fr: "" },
     summary: {
       en: "My name is Carmel Niyungeko, known as Artcal'O (“The Lone Wolf”) on GitHub. I’m a Full Stack Developer working on both the client side and server side of software applications. I develop REST APIs using Python for the backend and Vue.js for the frontend, and I build native mobile applications using both Ionic and Vue.js.\nTo ensure the best experience for my clients, I don’t just deliver the final product — I also handle deployment by configuring Virtual Private Servers (VPS) to host my apps, and by setting up hosting solutions for clients who prefer to run their applications on their own local servers. Beyond deployment, I provide reliable remote assistance and ongoing support for every project I deliver. I’m fully equipped to assist clients wherever they are, using tools such as Office 365, Slack, AnyDesk, and many other essential solutions that keep developers and clients connected and productive.",

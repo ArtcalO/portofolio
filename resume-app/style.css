@@ -127,6 +127,25 @@ body {
 }
 .field textarea { resize: vertical; }
 
+.photo-editor { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.photo-preview {
+  width: 84px; height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.photo-preview-placeholder {
+  width: 84px; height: 84px;
+  border-radius: 50%;
+  border: 1px dashed var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; color: var(--muted);
+  text-align: center;
+  flex-shrink: 0;
+}
+.photo-editor-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
 .i18n-row { display: flex; gap: 12px; }
 .i18n-col { flex: 1; position: relative; }
 .i18n-tag {
@@ -254,6 +273,16 @@ body.previewing #printArea .resume {
   padding: 24px 20px;
 }
 .resume-main { width: 66%; padding: 24px 24px; }
+
+.resume-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 14px;
+  border: 3px solid rgba(255,255,255,0.15);
+}
 
 .resume-name { font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
 .resume-title { font-size: 0.85rem; letter-spacing: 1px; color: var(--accent); margin-top: 4px; text-transform: uppercase; }

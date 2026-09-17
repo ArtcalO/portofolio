@@ -39,6 +39,33 @@ function nl2br(str) {
   return escapeHtml(str).replace(/\n/g, "<br>");
 }
 
+// Downscales/compresses an uploaded image file to a square-ish JPEG data URL
+// so photos don't bloat the saved .txt file or the exported documents.
+function resizeImageToDataURL(file, maxDim, quality) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onerror = () => reject(new Error("Could not read file"));
+    reader.onload = () => {
+      const img = new Image();
+      img.onerror = () => reject(new Error("Not a valid image"));
+      img.onload = () => {
+        let { width, height } = img;
+        if (width > maxDim || height > maxDim) {
+          if (width > height) { height = Math.round(height * (maxDim / width)); width = maxDim; }
+          else { width = Math.round(width * (maxDim / height)); height = maxDim; }
+        }
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(img, 0, 0, width, height);
+        resolve(canvas.toDataURL("image/jpeg", quality));
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
 // text-of a translatable field {en,fr} for the *editor* list previews (always English-first)
 function t(field) {
   if (!field) return "";
@@ -245,6 +272,18 @@ function renderProfileTab(container) {
   card.className = "card";
   card.innerHTML = `
     <div class="card-header"><h2>Profile</h2></div>
+    <div class="field">
+      <label>Profile photo</label>
+      <div class="photo-editor">
+        <img id="p-photo-preview" class="photo-preview" src="${state.profile.photo || ""}" style="${state.profile.photo ? "" : "display:none;"}">
+        <div class="photo-preview-placeholder" id="p-photo-placeholder" style="${state.profile.photo ? "display:none;" : ""}">No photo</div>
+        <div class="photo-editor-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="p-photo-upload">Upload photo</button>
+          <button type="button" class="btn btn-danger btn-sm" id="p-photo-remove" ${state.profile.photo ? "" : "disabled"}>Remove</button>
+          <input type="file" id="p-photo-input" accept="image/*" hidden>
+        </div>
+      </div>
+    </div>
     <div class="field"><label>First name</label><input type="text" id="p-first" value="${escapeHtml(state.profile.firstName)}"></div>
     <div class="field"><label>Last name</label><input type="text" id="p-last" value="${escapeHtml(state.profile.lastName)}"></div>
     <div class="field">
@@ -264,6 +303,36 @@ function renderProfileTab(container) {
     <button class="btn btn-primary" id="p-save">Save Profile</button>
   `;
   container.appendChild(card);
+
+  const photoImg = card.querySelector("#p-photo-preview");
+  const photoPlaceholder = card.querySelector("#p-photo-placeholder");
+  const photoRemoveBtn = card.querySelector("#p-photo-remove");
+  const photoInput = card.querySelector("#p-photo-input");
+
+  card.querySelector("#p-photo-upload").addEventListener("click", () => photoInput.click());
+
+  photoInput.addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    resizeImageToDataURL(file, 500, 0.85).then((dataUrl) => {
+      state.profile.photo = dataUrl;
+      photoImg.src = dataUrl;
+      photoImg.style.display = "";
+      photoPlaceholder.style.display = "none";
+      photoRemoveBtn.disabled = false;
+      persist();
+    }).catch((err) => alert("Could not load this image: " + err.message));
+    e.target.value = "";
+  });
+
+  photoRemoveBtn.addEventListener("click", () => {
+    state.profile.photo = "";
+    photoImg.removeAttribute("src");
+    photoImg.style.display = "none";
+    photoPlaceholder.style.display = "";
+    photoRemoveBtn.disabled = true;
+    persist();
+  });
 
   const contact = document.createElement("div");
   contact.className = "card";
@@ -672,6 +741,7 @@ function buildPreviewHTML(lang) {
   return `
   <div class="resume">
     <aside class="resume-sidebar">
+      ${p.photo ? `<img class="resume-photo" src="${p.photo}" alt="">` : ""}
       <div class="resume-name">${escapeHtml(p.firstName)}<br>${escapeHtml(p.lastName)}</div>
       <div class="resume-title">${escapeHtml(tLang(p.title, lang))}</div>
 
@@ -816,6 +886,7 @@ function buildWordHTML(lang) {
   <table style="width:100%;border-collapse:collapse;">
     <tr>
       <td ${sideStyle}>
+        ${p.photo ? `<img src="${p.photo}" alt="" style="width:110px;height:110px;border-radius:50%;object-fit:cover;display:block;margin:0 0 10px 0;">` : ""}
         <div style="font-size:16pt;font-weight:bold;">${escapeHtml(p.firstName)}<br>${escapeHtml(p.lastName)}</div>
         <div style="font-size:11pt;letter-spacing:1px;">${escapeHtml(tLang(p.title, lang))}</div>
 
