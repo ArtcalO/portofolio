@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head><meta charset="utf-8"><title>Resume</title></head>
+<body>
+  <table style="width:100%;border-collapse:collapse;">
+    <tr>
+      <td style="background:#1f2d3d;color:#ffffff;padding:16px;width:34%;vertical-align:top;font-family:Calibri,Arial,sans-serif;font-size:11pt;">
+        <div style="font-size:16pt;font-weight:bold;">Carmel<br>Niyungeko</div>
+        <div style="font-size:11pt;letter-spacing:1px;">Fullstack Developer</div>
+
+        <h4 style="color:#4fd1c5;font-size:12pt;margin:14px 0 6px 0;border-bottom:1px solid #4fd1c5;padding-bottom:3px;">CONTACT</h4>
+        <div>+257 68 46 18 41 (WhatsApp)</div>
+        <div>niyca14@gmail.com</div>
+        <div>artcalo@ksquad.dev</div>
+        <div>github.com/ArtcalO</div>
+        <div>https://sessionize.com/artcalo-artcalo/</div>
+        <div>Gasenyi, Muyaga</div>
+
+        <h4 style="color:#4fd1c5;font-size:12pt;margin:14px 0 6px 0;border-bottom:1px solid #4fd1c5;padding-bottom:3px;">PERSONNEL</h4>
+        <div>Nationalité: Burundian</div>
+        <div>Langues: Kirundi, French, English</div>
+        <div>Loisir: Basketball</div>
+        <div>Religion: JW</div>
+
+        <h4 style="color:#4fd1c5;font-size:12pt;margin:14px 0 6px 0;border-bottom:1px solid #4fd1c5;padding-bottom:3px;">CENTRES D'INTÉRÊT</h4>
+        <div>Kirundi Language</div><div>Hacking &amp; testing</div><div>Design</div><div>Drawing</div>
+
+        <h4 style="color:#4fd1c5;font-size:12pt;margin:14px 0 6px 0;border-bottom:1px solid #4fd1c5;padding-bottom:3px;">RÉSEAUX</h4>
+        <div>Twitter: twitter.com/ArtcalO97</div><div>Facebook: Carmel Niyungeko</div>
+
+        <h4 style="color:#4fd1c5;font-size:12pt;margin:14px 0 6px 0;border-bottom:1px solid #4fd1c5;padding-bottom:3px;">COMPÉTENCES</h4>
+        
+    <h5 style="margin:8px 0 4px 0;">Development &amp; Frameworks</h5>
+    <div style="font-size:10pt;margin:2px 0;">HTML 5 &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">CSS &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">JavaScript &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">Vue.js &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">Ionic &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">Python &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">Django &mdash; 90%</div><div style="font-size:10pt;margin:2px 0;">DRF &mdash; 90%</div>
+  
+    <h5 style="margin:8px 0 4px 0;">Tools</h5>
+    <div style="font-size:10pt;margin:2px 0;">MS Excel &mdash; 80%</div><div style="font-size:10pt;margin:2px 0;">MS Word &mdash; 70%</div><div style="font-size:10pt;margin:2px 0;">MS PowerPoint &mdash; 80%</div><div style="font-size:10pt;margin:2px 0;">Illustrator &mdash; 60%</div><div style="font-size:10pt;margin:2px 0;">Photoshop &mdash; 80%</div>
+  
+      </td>
+      <td style="padding:16px;width:66%;vertical-align:top;font-family:Calibri,Arial,sans-serif;font-size:11pt;">
+        <h4 style="color:#1f2d3d;font-size:13pt;margin:14px 0 6px 0;border-bottom:2px solid #1f2d3d;padding-bottom:3px;">PROFIL</h4>
+        <p>My name is Carmel Niyungeko, known as Artcal'O (“The Lone Wolf”) on GitHub. I’m a Full Stack Developer working on both the client side and server side of software applications. I develop REST APIs using Python for the backend and Vue.js for the frontend, and I build native mobile applications using both Ionic and Vue.js.<br>To ensure the best experience for my clients, I don’t just deliver the final product — I also handle deployment by configuring Virtual Private Servers (VPS) to host my apps, and by setting up hosting solutions for clients who prefer to run their applications on their own local servers. Beyond deployment, I provide reliable remote assistance and ongoing support for every project I deliver. I’m fully equipped to assist clients wherever they are, using tools such as Office 365, Slack, AnyDesk, and many other essential solutions that keep developers and clients connected and productive.</p>
+        <h4 style="color:#1f2d3d;font-size:13pt;margin:14px 0 6px 0;border-bottom:2px solid #1f2d3d;padding-bottom:3px;">EXPÉRIENCE PROFESSIONNELLE</h4>
+        
+    <p style="margin:8px 0;">
+      <b>Now &nbsp; Palladium / Data.Fi (FR test)</b><br>
+      <i>Software Developer / Help Desk Specialist</i><br>
+      Working hand in hand with the Ministry of Health (MoH) and other stakeholders to strengthen digital health infrastructure, particularly health applications, while leveraging the national health data platform (DHIS2) for data analysis, dashboard development, and process automation.
+    </p>
+    <p style="margin:8px 0;">
+      <b>2026 &nbsp; SkyNet-Burundi</b><br>
+      <i>Digital Marketing Instructor for the Talent 4 Startup Programme of Digital Africa</i><br>
+      
+    </p>
+    <p style="margin:8px 0;">
+      <b>2025 &nbsp; AI Agents &amp; NLP</b><br>
+      
+      Built different AI agents for the microfinance institution MEFI. Built a Kirundi tokenizer from scratch: ktokenizer.ksquad.dev
+    </p>
+    <p style="margin:8px 0;">
+      <b>2024 &nbsp; 1st Place Winner – Hackathon on VMs</b><br>
+      
+      1st place winner at the hackathon organized at the University of Lake Tanganyika as part of the KWIGA Summer School, on June 22–24, 2024. Subject: building an IaaS-like service using the Firecracker Hypervisor.
+    </p>
+    <p style="margin:8px 0;">
+      <b>2024 &nbsp; K Squad Leader &amp; CTO at MEFI</b><br>
+      
+      
+    </p>
+    <p style="margin:8px 0;">
+      <b>2023 &nbsp; Developed eFeza Mobile App</b><br>
+      
+      Published on the Play Store as eFeza, under HOGI.
+    </p>
+    <p style="margin:8px 0;">
+      <b>2022 &nbsp; CTO at MEFI Opportunity (Microfinance)</b><br>
+      
+      Chief Technical Officer at MEFI. In charge of technical issues and decisions; maintaining and extending the MEFI software.
+    </p>
+    <p style="margin:8px 0;">
+      <b>2021 &nbsp; Google Hash Code Competition</b><br>
+      
+      Participated in Google’s team-based programming competition. Since 2019, worked on many projects, both backend and frontend.
+    </p>
+    <p style="margin:8px 0;">
+      <b>2020 &nbsp; Full Stack Developer at HOGI</b><br>
+      
+      One of the main developers at HOGI — worked on many projects (backend and frontend) and designed project architecture.
+    </p>
+    <p style="margin:8px 0;">
+      <b>2018 &nbsp; Trainer at Africa Code Week</b><br>
+      
+      Trained over 90 girls as part of E-Skills For Girls using Java. Participants came from École Internationale de Bujumbura (EIB), BIMS, and Lycée du Saint Esprit (LSE).
+    </p>
+        <h4 style="color:#1f2d3d;font-size:13pt;margin:14px 0 6px 0;border-bottom:2px solid #1f2d3d;padding-bottom:3px;">FORMATION</h4>
+        
+    <p style="margin:6px 0;"><b>Software Engineering</b> (2019–2021)<br>ULT Kigobe (University)</p>
+  
+    <p style="margin:6px 0;"><b>Informatique d'Opérateur</b> (2015–2018)<br>ETS Kamenge (High School)</p>
+  
+    <p style="margin:6px 0;"><b>Secondary School (8–10è)</b> (2012–2015)<br>LM Gihosha</p>
+  
+    <p style="margin:6px 0;"><b>Secondary School (7–8è)</b> <br>Lycée du Saint Esprit (LSE)</p>
+  
+    <p style="margin:6px 0;"><b>Primary School (5–6è)</b> (2007–2010)<br>EP Gihosha</p>
+  
+    <p style="margin:6px 0;"><b>Primary School (1–4è)</b> (2003–2007)<br>EP Gasenyi</p>
+  
+        <h4 style="color:#1f2d3d;font-size:13pt;margin:14px 0 6px 0;border-bottom:2px solid #1f2d3d;padding-bottom:3px;">PORTFOLIO</h4>
+        
+    <p style="margin:6px 0;">&#9642; <b>Akiwacu Explore – Mobile App</b><br>Akiwacu Explore lets you uncover the hidden beauty of Burundi — from forgotten trails to cultural gems — all in one powerful, free Android app.<br>https://apk.burundi-explore.bi/</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>MEFI API &amp; MEFI Info</b><br>Designed the architecture and implemented an API for the microfinance MEFI Opportunity, plus MEFI Info based on SMS integration built with Lumitel.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>SRDI – EBMS Integration</b><br>With my team, designed the architecture and implemented a web-based solution for EBMS and SRDI bill management. SRDI is now in production and works perfectly.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>USSD Integration</b><br>Implemented a USSD-based integration between HOGI and Lumitel, including airtime and SMS-brand integration. Now used by MEFI.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>CHIMIO API &amp; UI</b><br>Designed the architecture of CHIMIO store and bill management, including the EBM system. In production and currently used by CHIMIO.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>Scraper Tool for Leboncoin.fr</b><br>Coded a tool to scrape classified ads from leboncoin.fr at the request of Professor Jean-Luc Menaud (IMT Atlantique) for his research work.<br>github.com/ArtcalO/leboncoin-scrapping</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>RC Retraining – Website</b><br>A website for RC Retraining, an enterprise that recycles plastic bags and bottles into art and fashion objects.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>Kiosque API</b><br>Developed an API for BIMBO Super Market to manage different shops, including pharmacies. Still in production.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>Podika – Streaming Web App</b><br>In 2021, implemented a podcasting web app on behalf of Jimbere Magazine. Still running.<br>podika.net</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>DIHAN API – Microfinance</b><br>Created an API for DIHAN Microfinance, helping them manage their banking system across multiple operations through a web app. Still in use.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>Vitel API</b><br>API system for EVD and telecom recharge-card management. Vitel is one of the distributors of EVD and telecom recharge cards in Burundi. Still in production.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>AnyPay System</b><br>Implemented a complete system (API &amp; frontend) for enterprises such as Now-Telecom, Nelic-Telecom and Avecom for their airtime management.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>Miss Kayanza Votes System</b><br>Voting system implemented under K Squad.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>K Tickets</b><br>Event ticket management, used at the Miss Kayanza event on 31 Dec. 2023.</p>
+  
+    <p style="margin:6px 0;">&#9642; <b>Ibisokozo API &amp; Graph</b><br>API for collecting ibisokozo, exposing both REST and GraphQL endpoints.</p>
+  
+        <h4 style="color:#1f2d3d;font-size:13pt;margin:14px 0 6px 0;border-bottom:2px solid #1f2d3d;padding-bottom:3px;">CONFÉRENCES & INTERVENTIONS</h4>
+        
+    <p style="margin:6px 0;"><b>2026 &nbsp; Fintech Workshop – 24 April 2026</b>
+    <br><i>What are the barriers to unlocking its full potential, and how can blockchain accelerate its growth for SMEs</i>
+    
+    </p>
+  
+    <p style="margin:6px 0;"><b>2026 &nbsp; FGI Jeunesse – 16 February 2026</b>
+    <br><i>Le numérique au cœur de l’Afrique Centrale : moteur d’innovation, levier d’inclusion et vecteur de développement durable pour la jeunesse Africaine</i>
+    <br>FGI – Forum des jeunes des Etats de la Communauté d’Afrique Centrale sur la Gouvernance de l'Internet
+    <br>https://youtu.be/ywJZ8yR8kqI?list=PLlg8We3ePxcMyA01kzpJDzBu3_OADzK2m&amp;t=9256</p>
+  
+    <p style="margin:6px 0;"><b>2025 &nbsp; Workshop Talent 4 Startups 2025</b>
+    <br><i>Réussir sa carrière dans le numérique : stratégies, erreurs à éviter et opportunités</i>
+    
+    </p>
+  
+    <p style="margin:6px 0;"><b>2025 &nbsp; SecureNet Summit 4th Edition – 17 Oct. 2025 (Special Guest)</b>
+    <br><i>Désinformation et intelligence artificielle : impacts sur la société et réponses possibles</i>
+    <br>Free Tech Institute, Vovota Company, Internet Society Foundation
+    </p>
+  
+    <p style="margin:6px 0;"><b>2024 &nbsp; Blockchain Technology – 1 June 2024</b>
+    <br><i>Empowering Transformation through Blockchain Technology: Analysis and Discussions</i>
+    <br>Free Tech Institute, ICP Global
+    </p>
+  
+    <p style="margin:6px 0;"><b>2024 &nbsp; Blockchain Technology – 10 Oct. 2024</b>
+    <br><i>Sécurité informatique face à l'Internet des objets et à la technologie Blockchain</i>
+    <br>Free Tech Institute, Internet Society Foundation
+    </p>
+  
+    <p style="margin:6px 0;"><b>2020–2024 &nbsp; @DevFest</b>
+    
+    <br>GDG, Google
+    <br>https://sessionize.com/artcalo-artcalo/</p>
+  
+      </td>
+    </tr>
+  </table></body>
+</html>

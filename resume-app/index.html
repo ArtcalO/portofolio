@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-title">📄 Resume Builder</div>
+  <div class="topbar-actions">
+    <label class="lang-toggle">
+      Preview / Export language:
+      <select id="exportLang">
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+      </select>
+    </label>
+    <button id="btnPreview" class="btn btn-secondary">Preview</button>
+    <button id="btnExportPdf" class="btn btn-secondary">Export PDF</button>
+    <button id="btnExportWord" class="btn btn-secondary">Export Word</button>
+    <span class="sep"></span>
+    <button id="btnSaveFile" class="btn btn-primary">Save to .txt</button>
+    <button id="btnLoadFile" class="btn btn-primary">Load from .txt</button>
+    <input type="file" id="fileInput" accept=".txt,.json" hidden>
+    <button id="btnReset" class="btn btn-danger">Reset</button>
+  </div>
+</header>
+
+<div class="app-layout">
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="profile">Profile &amp; Contact</button>
+    <button class="tab-btn" data-tab="personal">Personal, Interests &amp; Connect</button>
+    <button class="tab-btn" data-tab="experience">Work Experience</button>
+    <button class="tab-btn" data-tab="education">Education</button>
+    <button class="tab-btn" data-tab="skills">Skills</button>
+    <button class="tab-btn" data-tab="portfolio">Portfolio</button>
+    <button class="tab-btn" data-tab="speeches">Speeches &amp; Conferences</button>
+  </nav>
+
+  <main class="tab-content" id="tabContent">
+    <!-- rendered by app.js -->
+  </main>
+</div>
+
+<div class="statusbar" id="statusbar">Ready.</div>
+
+<!-- Generic modal for add/edit forms -->
+<div id="modalOverlay" class="modal-overlay hidden">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="modalTitle">Edit</h3>
+      <button id="modalClose" class="modal-close">&times;</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-footer">
+      <button id="modalCancel" class="btn btn-secondary">Cancel</button>
+      <button id="modalSave" class="btn btn-primary">Save</button>
+    </div>
+  </div>
+</div>
+
+<!-- Print / export area, hidden on screen, shown only for printing -->
+<div id="printArea"></div>
+<button id="previewCloseBtn" class="preview-close-btn" type="button">&times; Close preview</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+:root {
+  --dark: #1f2d3d;
+  --accent: #2fb8a6;
+  --accent-light: #e6f7f5;
+  --border: #dfe4ea;
+  --bg: #f4f6f8;
+  --text: #2b3440;
+  --muted: #6b7684;
+  --danger: #e0554f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ------------------------------------------------------------------ */
+/* Topbar                                                              */
+/* ------------------------------------------------------------------ */
+.topbar {
+  background: var(--dark);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.topbar-title { font-size: 1.1rem; font-weight: 600; }
+.topbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lang-toggle { font-size: 0.85rem; display: flex; align-items: center; gap: 6px; }
+.lang-toggle select { padding: 4px 6px; border-radius: 4px; border: none; }
+.sep { width: 1px; height: 22px; background: rgba(255,255,255,0.3); margin: 0 4px; }
+
+.btn {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.btn:hover { opacity: 0.85; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-secondary { background: #445266; color: #fff; }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-sm { padding: 4px 10px; font-size: 0.8rem; }
+
+/* ------------------------------------------------------------------ */
+/* Layout                                                               */
+/* ------------------------------------------------------------------ */
+.app-layout { display: flex; min-height: calc(100vh - 90px); }
+
+.tabs {
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+  flex-shrink: 0;
+}
+.tab-btn {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 12px 18px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--text);
+  border-left: 3px solid transparent;
+}
+.tab-btn:hover { background: var(--accent-light); }
+.tab-btn.active {
+  border-left-color: var(--accent);
+  background: var(--accent-light);
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.tab-content {
+  flex: 1;
+  padding: 24px;
+  max-width: 900px;
+}
+
+.statusbar {
+  padding: 6px 20px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  background: #fff;
+  border-top: 1px solid var(--border);
+}
+
+/* ------------------------------------------------------------------ */
+/* Cards / fields                                                       */
+/* ------------------------------------------------------------------ */
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.card-header h2 { margin: 0; font-size: 1.05rem; color: var(--dark); }
+
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.field input[type="text"], .field input[type="number"], .field textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+.field textarea { resize: vertical; }
+
+.i18n-row { display: flex; gap: 12px; }
+.i18n-col { flex: 1; position: relative; }
+.i18n-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Record lists                                                        */
+/* ------------------------------------------------------------------ */
+.record-list { display: flex; flex-direction: column; gap: 8px; }
+.empty { color: var(--muted); font-size: 0.85rem; font-style: italic; }
+
+.record-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.record-summary { flex: 1; font-size: 0.88rem; }
+.record-summary .tag {
+  display: inline-block;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-right: 8px;
+}
+.record-summary .muted { color: var(--muted); font-size: 0.82rem; margin-top: 2px; }
+
+.record-actions { display: flex; gap: 4px; flex-shrink: 0; }
+.icon-btn {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.icon-btn:hover { background: var(--accent-light); }
+.icon-btn.danger:hover { background: #fdecea; color: var(--danger); }
+
+/* Skills tab */
+.skill-bars { margin-top: 6px; display: flex; flex-direction: column; gap: 4px; }
+.skill-bar-item { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; }
+.skill-bar-item span:first-child { width: 110px; flex-shrink: 0; }
+.bar { flex: 1; height: 8px; background: var(--border); border-radius: 4px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--accent); }
+.pct { width: 34px; color: var(--muted); }
+
+.extra-field { margin-bottom: 14px; }
+.extra-field > label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+
+.skill-editor-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.skill-editor-row .sk-name { flex: 1 1 auto; min-width: 0; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; }
+.skill-editor-row .sk-level { flex: 0 0 60px; width: 60px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; }
+
+/* ------------------------------------------------------------------ */
+/* Modal                                                                */
+/* ------------------------------------------------------------------ */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000;
+}
+.modal-overlay.hidden { display: none; }
+.modal {
+  background: #fff;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 640px;
+  max-height: 85vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.modal-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.modal-header h3 { margin: 0; }
+.modal-close { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--muted); }
+.modal-body { padding: 18px 20px; }
+.modal-footer {
+  display: flex; justify-content: flex-end; gap: 8px;
+  padding: 14px 20px; border-top: 1px solid var(--border);
+}
+
+/* ------------------------------------------------------------------ */
+/* Resume preview (screen + used for print)                            */
+/* ------------------------------------------------------------------ */
+#printArea { display: none; }
+
+body.previewing #printArea {
+  display: block;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 2000;
+  overflow: auto;
+  padding: 30px;
+}
+body.previewing #printArea .resume {
+  background: #fff;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.resume { display: flex; font-family: Calibri, Arial, sans-serif; color: #2b3440; }
+.resume-sidebar {
+  background: var(--dark);
+  color: #fff;
+  width: 34%;
+  padding: 24px 20px;
+}
+.resume-main { width: 66%; padding: 24px 24px; }
+
+.resume-name { font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
+.resume-title { font-size: 0.85rem; letter-spacing: 1px; color: var(--accent); margin-top: 4px; text-transform: uppercase; }
+
+.resume-section { margin-top: 18px; font-size: 0.82rem; }
+.resume-sidebar .resume-section h4 {
+  color: var(--accent);
+  font-size: 0.78rem;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 4px;
+  margin: 0 0 8px 0;
+}
+.resume-sidebar .resume-section div, .resume-sidebar .resume-section li { margin-bottom: 4px; word-break: break-word; }
+.resume-sidebar ul { margin: 0; padding-left: 16px; }
+
+.resume-main .resume-section h4 {
+  color: var(--dark);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  border-bottom: 2px solid var(--dark);
+  padding-bottom: 4px;
+  margin: 0 0 10px 0;
+}
+.r-profile-text { white-space: pre-wrap; line-height: 1.5; }
+
+.r-item { display: flex; gap: 12px; margin-bottom: 12px; }
+.r-item-year { width: 60px; flex-shrink: 0; font-weight: 700; color: var(--accent); font-size: 0.78rem; }
+.r-item-body { flex: 1; }
+.r-item-title { font-weight: 700; font-size: 0.85rem; }
+.r-item-subtitle { font-style: italic; color: var(--muted); font-size: 0.8rem; }
+.r-item-desc { font-size: 0.8rem; margin-top: 3px; line-height: 1.4; }
+.r-item-link { font-size: 0.78rem; color: var(--accent); margin-top: 2px; }
+
+.r-skillgroup { margin-bottom: 10px; }
+.r-skillgroup h5 { font-size: 0.78rem; margin: 0 0 6px 0; color: #fff; }
+.r-skill { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+.r-skill-name { width: 80px; font-size: 0.72rem; flex-shrink: 0; }
+.r-bar { flex: 1; height: 6px; background: rgba(255,255,255,0.25); border-radius: 3px; overflow: hidden; }
+.r-bar-fill { height: 100%; background: var(--accent); }
+
+/* ------------------------------------------------------------------ */
+/* Preview close button (touch-friendly, no Escape key on mobile)      */
+/* ------------------------------------------------------------------ */
+.preview-close-btn {
+  display: none;
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 2100;
+  background: var(--dark);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+body.previewing .preview-close-btn { display: block; }
+
+/* ------------------------------------------------------------------ */
+/* Responsive breakpoints                                              */
+/* ------------------------------------------------------------------ */
+
+/* Tablet and below: narrower content padding, tabs stay side-by-side but slimmer */
+@media (max-width: 1024px) {
+  .tab-content { padding: 18px; max-width: 100%; }
+  .tabs { width: 180px; }
+}
+
+/* Phones / small tablets: stack nav on top, single-column forms */
+@media (max-width: 768px) {
+  .topbar { padding: 10px 14px; }
+  .topbar-title { font-size: 1rem; }
+  .sep { display: none; }
+
+  .app-layout { flex-direction: column; min-height: auto; }
+
+  .tabs {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 6px 8px;
+  }
+  .tab-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+    padding: 10px 14px;
+  }
+  .tab-btn.active { border-left-color: transparent; border-bottom-color: var(--accent); }
+
+  .tab-content { padding: 14px; }
+
+  .i18n-row { flex-direction: column; gap: 6px; }
+
+  .card { padding: 14px 16px; }
+  .card-header { flex-wrap: wrap; gap: 8px; }
+
+  .record-row { flex-wrap: wrap; }
+  .record-actions { width: 100%; justify-content: flex-end; }
+
+  .resume { flex-direction: column; }
+  .resume-sidebar, .resume-main { width: 100%; }
+
+  body.previewing #printArea { padding: 12px; }
+
+  .skill-bar-item span:first-child { width: 80px; }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .topbar-actions { width: 100%; }
+  .topbar-actions .btn { flex: 1 1 auto; }
+  .lang-toggle { width: 100%; justify-content: space-between; }
+
+  .modal { width: 95%; max-height: 92vh; }
+  .modal-header, .modal-body, .modal-footer { padding: 14px 16px; }
+
+  .skill-editor-row { flex-wrap: wrap; }
+  .skill-editor-row .sk-name { flex-basis: 100%; }
+
+  .record-summary .tag { margin-bottom: 4px; }
+}
+
+/* ------------------------------------------------------------------ */
+/* Print                                                                */
+/* ------------------------------------------------------------------ */
+@media print {
+  body > *:not(#printArea) { display: none !important; }
+  #printArea {
+    display: block !important;
+    position: static !important;
+    background: none !important;
+    padding: 0 !important;
+  }
+  body.printing #printArea .resume { max-width: 100%; }
+  .resume-sidebar { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  @page { margin: 0.4in; }
+}
